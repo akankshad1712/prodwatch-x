@@ -1,0 +1,9 @@
+target/
+node_modules/
+.next/
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+coverage/
