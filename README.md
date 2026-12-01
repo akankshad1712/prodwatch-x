@@ -23,7 +23,7 @@ ProdWatch X is an operations command centre for engineering and support teams. I
 
 It is designed to demonstrate the engineering practices behind production support and reliability work: structured evidence, controlled state transitions, safe diagnostics, traceable actions, measurable service-level objectives and repeatable deployment.
 
-> **Scope note:** This repository is a runnable portfolio implementation, not a certified banking platform or a production-ready replacement for an enterprise ITSM/observability suite. It uses synthetic data and safe, read-only diagnostic queries. Do not connect it to real customer or payment data.
+
 
 ## ◈ Experience preview
 
